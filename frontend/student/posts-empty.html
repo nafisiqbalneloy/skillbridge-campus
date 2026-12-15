@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Posts - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="subjects.html" class="">Subjects</a></li>
+          <li><a href="posts.html" class="active">Posts</a></li>
+          <li><a href="tutors.html" class="">Tutors</a></li>
+          <li><a href="dashboard.html" class="">Dashboard</a></li>
+          <li><a href="profile.html" class="nav-profile "><span class="avatar sm">NN</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container row-between">
+    <div>
+      <h1>Posts</h1>
+      <p>Tutors offer help. Students ask for help. Find a match.</p>
+    </div>
+    <a href="post-new.html" class="btn btn-accent">Create a post</a>
+  </div>
+</section>
+
+<div class="container page-body">
+  <form class="card mb-3" onsubmit="return false">
+    <div class="filter-bar">
+      <div class="form-group grow">
+        <label for="q">Search</label>
+        <input type="text" id="q" name="q" value="zzzzzz" class="form-control" placeholder="Search by keyword">
+      </div>
+      <div class="form-group">
+        <label for="type">Type</label>
+        <select id="type" name="type" class="form-control">
+          <option value="">All</option>
+          <option value="offer" >Teaching offer</option>
+          <option value="request" >Learning request</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <select id="subject" name="subject" class="form-control">
+          <option value="">All subjects</option>
+          <option value="19" >Business Statistics</option><option value="18" >Financial Accounting</option><option value="20" >Organizational Behavior</option><option value="17" >Principles of Marketing</option><option value="9" >Algorithms</option><option value="13" >Computer Networks</option><option value="1" >Data Structures</option><option value="10" >Database Systems</option><option value="12" >Object Oriented Programming</option><option value="11" >Operating Systems</option><option value="21" >Engineering Mechanics</option><option value="22" >Structural Analysis</option><option value="14" >Circuit Analysis</option><option value="15" >Digital Logic Design</option><option value="16" >Electronic Devices</option><option value="24" >Macroeconomics</option><option value="23" >Microeconomics</option><option value="26" >Academic Writing</option><option value="25" >English Composition</option><option value="2" >Calculus</option><option value="27" >Linear Algebra</option><option value="28" >Probability and Statistics</option><option value="29" >Excel for Business</option><option value="5" >Graphic Design</option><option value="8" >Public Speaking</option><option value="3" >Python</option><option value="6" >UI/UX</option><option value="7" >Video Editing</option><option value="4" >Web Development</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="mode">Mode</label>
+        <select id="mode" name="mode" class="form-control">
+          <option value="">Any mode</option>
+          <option value="in_person" >In person</option>
+          <option value="meet" >Google Meet</option>
+          <option value="discord" >Discord</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary">Search</button>
+    </div>
+  </form>
+
+  <div class="grid grid-2">
+    
+    <div class="card empty" style="grid-column: 1 / -1;">No posts match your search yet.</div>
+    
+  </div>
+</div>
+
+  </main>
+
+  <!-- Footer: same on every page -->
+  <footer class="footer footer-full">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="logo">
+            <span class="logo-mark"><svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg></span>
+            <span>SkillBridge <span class="accent">Campus</span></span>
+          </a>
+          <p class="footer-tagline">Learn from Peers. Share What You Know.</p>
+          <p>A free place for UIU students to find approved peer tutors, book sessions and review them.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="../student/subjects.html">Subjects</a></li>
+            <li><a href="../student/tutors.html">Tutors</a></li>
+            <li><a href="../student/posts.html">Posts</a></li>
+            <li><a href="../index.html#how">How it works</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="../student/dashboard.html">Dashboard</a></li>
+            <li><a href="../student/profile.html">My profile</a></li>
+            <li><a href="../student/tutor-apply.html">Become a tutor</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Trust and safety</h4>
+          <ul>
+            <li class="tick-li">Tutors are approved by an admin</li>
+            <li class="tick-li">WhatsApp numbers are never public</li>
+            <li><a href="../student/report.html">Report a problem</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <small>&copy; 2026 SkillBridge Campus</small>
+        <a href="#top">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  
+</body>
+</html>
