@@ -81,6 +81,12 @@ frontend/
   static/js/      chat script for the sample pages
 ```
 
+## How we work with Git
+
+- Every member works on their own branch, named `feature_studentID` (for example `student-pages_0112330617`).
+- We write clear commit messages that say what changed.
+- When a feature works, we open a pull request into `main`.
+
 ## Team
 
 | Member | Student ID | Features |
