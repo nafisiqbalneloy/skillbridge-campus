@@ -1,0 +1,364 @@
+/* profile-edit.css - all styles of profile-edit.html. Colours and basic rules are in static/css/base.css. */
+
+/* ---------- Layout helpers ---------- */
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.container-sm {
+  max-width: 760px;
+}
+
+.page-body {
+  padding: 36px 0 24px;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar {
+  background: rgba(255, 244, 227, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.logo:hover {
+  text-decoration: none;
+}
+
+.logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--primary), #3B82F6);
+  display: grid;
+  place-items: center;
+}
+
+.logo-mark svg {
+  width: 20px;
+  height: 20px;
+  stroke: #fff;
+  fill: none;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.logo .accent {
+  color: var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-links a {
+  color: var(--text);
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.97rem;
+}
+
+.nav-links a:hover {
+  background: var(--primary-soft);
+  text-decoration: none;
+}
+
+.nav-links a.active {
+  color: var(--primary);
+  background: var(--primary-soft);
+}
+
+.nav-links .btn {
+  margin-left: 6px;
+}
+
+.nav-links a.btn-primary {
+  color: #fff;
+}
+
+.nav-links a.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.nav-links a.btn-outline {
+  color: var(--primary);
+}
+
+/* Log in button in the navbar: blue border so it is easy to see */
+
+.navbar .btn-outline {
+  border: 1.5px solid var(--primary);
+}
+
+.navbar .btn-outline:hover {
+  background: var(--primary-soft);
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-align: center;
+  font-family: inherit;
+  line-height: 1.4;
+  transition: background 0.15s, box-shadow 0.15s, transform 0.1s;
+}
+
+.btn:hover {
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-outline {
+  background: var(--surface);
+  color: var(--primary);
+  border-color: var(--border);
+}
+
+.btn-outline:hover {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+}
+
+.btn-sm {
+  padding: 7px 14px;
+  font-size: 0.85rem;
+}
+
+.btn-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Cards ---------- */
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  box-shadow: var(--shadow);
+}
+
+/* ---------- Forms and alerts ---------- */
+
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  font-size: 0.92rem;
+}
+
+.form-control {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 1rem;
+  font-family: inherit;
+  color: var(--text);
+  background: var(--surface);
+}
+
+.form-control:focus {
+  outline: 2px solid var(--primary);
+  outline-offset: 1px;
+  border-color: var(--primary);
+}
+
+textarea.form-control {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.form-help {
+  font-size: 0.83rem;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+/* ---------- Tutor and subject cards ---------- */
+
+.avatar {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 1.05rem;
+  flex-shrink: 0;
+}
+
+.avatar.sm {
+  width: 38px;
+  height: 38px;
+  font-size: 0.85rem;
+}
+
+/* ---------- Page header and filters ---------- */
+
+.page-header {
+  background: var(--header-bg);
+  border-bottom: 1px solid var(--border);
+  padding: 32px 0;
+}
+
+.page-header h1 {
+  font-size: 1.9rem;
+}
+
+.page-header p {
+  margin-top: 4px;
+}
+
+.breadcrumb {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 8px;
+}
+
+/* ---------- Small extras ---------- */
+
+.nav-links a.nav-profile {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-links form {
+  display: inline;
+}
+
+.form-control[type="datetime-local"] {
+  min-height: 46px;
+}
+
+/* ---------- Responsive (tablet and phone) ---------- */
+
+@media (max-width: 700px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .page-body {
+    padding: 24px 0 16px;
+  }
+
+  .page-header {
+    padding: 22px 0;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  /* navbar: logo on the first row, links scroll sideways on the second row */
+
+  .navbar .container {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 10px;
+    padding-bottom: 6px;
+    row-gap: 6px;
+  }
+
+  .navbar nav {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .nav-links {
+    scrollbar-width: none;
+    width: 100%;
+    overflow-x: auto;
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav-links a, .nav-links .btn {
+    white-space: nowrap;
+    padding: 7px 11px;
+    font-size: 0.92rem;
+  }
+
+  .logo {
+    font-size: 1.05rem;
+  }
+
+  /* footer */
+
+  /* landing page extras */
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Logged-out navbar (Log in + Sign up) stays on one row with the logo */
+
+@media (max-width: 700px) {
+  .logo {
+    white-space: nowrap;
+    font-size: 1rem;
+    gap: 8px;
+  }
+
+  .logo-mark {
+    width: 32px;
+    height: 32px;
+  }
+}

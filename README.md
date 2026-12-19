@@ -77,9 +77,10 @@ frontend/
   student/        student pages
   tutor/          tutor pages
   admin/          admin pages
-  static/css/     base.css (all styling)
-  static/js/      chat script for the sample pages
+  static/css/     base.css (colours and basic reset)
 ```
+
+Every HTML page has its own CSS file next to it with the same name (for example `student/dashboard.html` and `student/dashboard.css`). There is no JavaScript yet.
 
 ## How we work with Git
 
