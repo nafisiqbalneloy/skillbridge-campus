@@ -1,0 +1,146 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Structures session - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="../student/subjects.html" class="">Subjects</a></li>
+          <li><a href="../student/posts.html" class="">Posts</a></li>
+          <li><a href="../student/tutors.html" class="">Tutors</a></li>
+          <li><a href="../student/dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="../student/profile.html" class="nav-profile "><span class="avatar sm alt2">AM</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+<!--
+  This is the tutor view of ONE session. Django will use this same template for every status.
+  What changes with the status:
+  - requested: the tutor sees Accept and Decline. On Accept the tutor adds the Meet link, Discord link or place.
+  - accepted:  this sample. Join button, chat box, WhatsApp button, "Confirm completed" button.
+  - declined or cancelled: no chat, no buttons.
+  - completed: chat is read only, the student's review is shown if there is one.
+-->
+    
+<section class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="../student/dashboard.html">Dashboard</a> / Session</div>
+    <div class="row">
+      <h1>Data Structures session</h1>
+      <span class="badge badge-accepted">accepted</span>
+    </div>
+    <p>Nafis Iqbal Neloy (student) with Abdullah Al Muhaimin (tutor)</p>
+  </div>
+</section>
+
+<div class="container page-body">
+  <div class="two-col">
+
+    <!-- Left: chat (only when accepted or completed) -->
+    <div>
+      
+      <div class="card chat" id="chat" data-session="6" data-can-send="1">
+        <div class="chat-head">
+          <strong>Chat with Nafis Iqbal Neloy</strong>
+          <span class="small muted">Updates every 3 seconds</span>
+        </div>
+        <div class="chat-messages" id="chat-messages">
+          
+          <div class="msg theirs" data-id="1">Hi! Thanks for accepting my request.<span class="time">10:01 AM</span><a class="report" href="../student/report.html">Report</a></div>
+          
+          <div class="msg mine" data-id="2">No problem. What part of linked lists is confusing?<span class="time">10:02 AM</span></div>
+          
+          <div class="msg theirs" data-id="3">Mostly inserting a node in the middle.<span class="time">10:03 AM</span><a class="report" href="../student/report.html">Report</a></div>
+          
+        </div>
+        
+        <form class="chat-form" id="chat-form" autocomplete="off" onsubmit="return false">
+          
+          <input type="text" id="chat-input" class="form-control" maxlength="1000" placeholder="Type a message">
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+        <div class="form-error" id="chat-error" style="padding: 0 16px 10px;"></div>
+        
+      </div>
+      
+    </div>
+
+    <!-- Right: session details -->
+    <div>
+      <div class="card mb-3">
+        <h3 class="card-title">Details</h3>
+        <div class="info-list">
+          <div class="info-item"><div class="k">Date and time</div><div class="v">Tue, 22 Dec 2026, 4:00 PM</div></div>
+          <div class="info-item"><div class="k">Duration</div><div class="v">1 hour</div></div>
+          <div class="info-item"><div class="k">Mode</div><div class="v">Google Meet</div></div>
+          
+          <div class="info-item"><div class="k">Message</div><div class="v">Linked lists, please.</div></div>
+        </div>
+
+        
+        <div class="btn-group mt-2">
+          
+          <a href="https://meet.google.com/abc-defg-hij" target="_blank" rel="noopener" class="btn btn-accent">Join session</a>
+          
+          
+          <a href="https://wa.me/8801711000005" target="_blank" rel="noopener" class="btn btn-outline">Chat on WhatsApp</a>
+          
+        </div>
+        
+        
+      </div>
+
+      
+      <div class="card mb-3">
+        <h3 class="card-title">Mark as completed</h3>
+        <div class="confirm-row"><span class="tick ">✓</span> Student confirmed</div>
+        <div class="confirm-row"><span class="tick ">✓</span> Tutor confirmed</div>
+        <p class="small mb-2 mt-1">The session becomes completed when both of you confirm.</p>
+        
+          <form onsubmit="return false"><button type="submit" class="btn btn-primary btn-block">Confirm completed</button></form>
+        
+      </div>
+      
+
+      <a href="../student/report.html" class="small">Report Nafis Iqbal Neloy</a>
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  
+<script src="../static/js/demo-chat.js"></script>
+
+</body>
+</html>
