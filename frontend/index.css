@@ -1,0 +1,1283 @@
+/* index.css - all styles of index.html. Colours and basic rules are in static/css/base.css. */
+
+/* ---------- Layout helpers ---------- */
+
+.container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ---------- Navbar ---------- */
+
+.navbar {
+  background: rgba(255, 244, 227, 0.94);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 50;
+}
+
+.navbar .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 68px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 800;
+  font-size: 1.15rem;
+  color: var(--text);
+}
+
+.logo:hover {
+  text-decoration: none;
+}
+
+.logo-mark {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--primary), #3B82F6);
+  display: grid;
+  place-items: center;
+}
+
+.logo-mark svg {
+  width: 20px;
+  height: 20px;
+  stroke: #fff;
+  fill: none;
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.logo .accent {
+  color: var(--primary);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.nav-links a {
+  color: var(--text);
+  font-weight: 500;
+  padding: 8px 14px;
+  border-radius: var(--radius-sm);
+  font-size: 0.97rem;
+}
+
+.nav-links a:hover {
+  background: var(--primary-soft);
+  text-decoration: none;
+}
+
+.nav-links .btn {
+  margin-left: 6px;
+}
+
+.nav-links a.btn-primary {
+  color: #fff;
+}
+
+.nav-links a.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.nav-links a.btn-outline {
+  color: var(--primary);
+}
+
+/* Log in button in the navbar: blue border so it is easy to see */
+
+.navbar .btn-outline {
+  border: 1.5px solid var(--primary);
+}
+
+.navbar .btn-outline:hover {
+  background: var(--primary-soft);
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+  font-size: 0.95rem;
+  border: 1px solid transparent;
+  cursor: pointer;
+  text-align: center;
+  font-family: inherit;
+  line-height: 1.4;
+  transition: background 0.15s, box-shadow 0.15s, transform 0.1s;
+}
+
+.btn:hover {
+  text-decoration: none;
+  transform: translateY(-1px);
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: #1F1300;
+}
+
+.btn-accent:hover {
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+}
+
+.btn-outline {
+  background: var(--surface);
+  color: var(--primary);
+  border-color: var(--border);
+}
+
+.btn-outline:hover {
+  background: var(--primary-soft);
+  border-color: var(--primary);
+}
+
+.btn-lg {
+  padding: 14px 28px;
+  font-size: 1.05rem;
+}
+
+.btn-sm {
+  padding: 7px 14px;
+  font-size: 0.85rem;
+}
+
+/* ---------- Small extras ---------- */
+
+.nav-links form {
+  display: inline;
+}
+
+/* ---------- Responsive (tablet and phone) ---------- */
+
+@media (max-width: 700px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  /* navbar: logo on the first row, links scroll sideways on the second row */
+
+  .navbar .container {
+    flex-wrap: wrap;
+    height: auto;
+    padding-top: 10px;
+    padding-bottom: 6px;
+    row-gap: 6px;
+  }
+
+  .navbar nav {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .nav-links {
+    scrollbar-width: none;
+    width: 100%;
+    overflow-x: auto;
+    list-style: none;
+    margin: 0;
+    padding-left: 0;
+    flex-wrap: nowrap;
+    padding-bottom: 4px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav-links a, .nav-links .btn {
+    white-space: nowrap;
+    padding: 7px 11px;
+    font-size: 0.92rem;
+  }
+
+  .logo {
+    font-size: 1.05rem;
+  }
+
+  /* footer */
+
+  /* landing page extras */
+
+  .nav-links::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Logged-out navbar (Log in + Sign up) stays on one row with the logo */
+
+@media (max-width: 700px) {
+  .navbar-guest nav {
+    width: auto;
+  }
+
+  .navbar-guest .nav-links {
+    width: auto;
+    overflow: visible;
+  }
+
+  .navbar-guest .container {
+    flex-wrap: nowrap;
+  }
+
+  .logo {
+    white-space: nowrap;
+    font-size: 1rem;
+    gap: 8px;
+  }
+
+  .logo-mark {
+    width: 32px;
+    height: 32px;
+  }
+}
+
+/* ---------- Only on this page ---------- */
+
+.lp-hero {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+  padding: 96px 0 104px;
+  background:
+    radial-gradient(circle at 78% 30%, rgba(96, 140, 255, 0.50) 0%, transparent 46%),
+    linear-gradient(135deg, var(--hero-from) 0%, #1530A0 55%, var(--hero-to) 100%);
+}
+
+.lp-hero .container {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 40px;
+  align-items: center;
+}
+
+.lp-hero h1 {
+  font-family: var(--font-display);
+  color: #fff;
+  font-size: 3.5rem;
+  line-height: 1.08;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.lp-hero p.lp-lead {
+  color: rgba(255, 255, 255, 0.84);
+  font-size: 1.28rem;
+  margin: 24px 0 36px;
+  max-width: 480px;
+}
+
+.lp-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: #fff;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+
+.btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #fff;
+}
+
+/* The bridge: students on the left bank, tutors on the right, subjects on the arch */
+
+.lp-bridge {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 560 / 420;
+}
+
+.lp-bridge svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.lp-arch {
+  fill: none;
+  stroke: var(--accent);
+  stroke-width: 7;
+  stroke-linecap: round;
+}
+
+.lp-hang {
+  stroke: rgba(255, 255, 255, 0.35);
+  stroke-width: 2;
+}
+
+.lp-deck {
+  stroke: #fff;
+  stroke-width: 6;
+  stroke-linecap: round;
+}
+
+.lp-bank {
+  fill: rgba(255, 255, 255, 0.14);
+}
+
+.lp-water {
+  stroke: rgba(255, 255, 255, 0.18);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+.lp-chip {
+  position: absolute;
+  transform: translate(-50%, -100%);
+  white-space: nowrap;
+  background: var(--surface);
+  color: var(--text);
+  font-weight: 650;
+  font-size: 0.92rem;
+  padding: 7px 14px 7px 12px;
+  border-radius: 999px;
+  box-shadow: 0 10px 24px rgba(5, 15, 60, 0.35);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lp-chip i {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--primary);
+  display: block;
+}
+
+.lp-chip.warm i {
+  background: var(--accent);
+}
+
+.lp-chip.green i {
+  background: #16A34A;
+}
+
+.lp-chip.purple i {
+  background: var(--purple);
+}
+
+.lp-bank-label {
+  position: absolute;
+  bottom: 5%;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lp-bank-label.left {
+  left: 3%;
+}
+
+.lp-bank-label.right {
+  right: 3%;
+}
+
+.lp-bank-label span {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.lp-section {
+  padding: 96px 0;
+}
+
+.lp-section.white {
+  background: var(--surface);
+}
+
+.lp-section.sky {
+  background: var(--sky-soft);
+}
+
+.lp-head {
+  max-width: 800px;
+  margin-bottom: 44px;
+}
+
+.lp-head h2 {
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  line-height: 1.12;
+  margin-bottom: 12px;
+}
+
+.lp-head p {
+  font-size: 1.1rem;
+}
+
+.lp-group {
+  font-size: 1.05rem;
+  margin: 0 0 14px;
+}
+
+/* Course tiles: department badge + course name */
+
+.lp-courses {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+.lp-course {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 16px 18px;
+}
+
+.lp-dept {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  font-weight: 800;
+  font-size: 0.8rem;
+  color: #fff;
+  flex-shrink: 0;
+  letter-spacing: 0.02em;
+}
+
+.d-cse {
+  background: var(--primary);
+}
+
+.d-eee {
+  background: #D97706;
+}
+
+.d-bba {
+  background: #16A34A;
+}
+
+.lp-course strong {
+  display: block;
+  line-height: 1.25;
+}
+
+.lp-course small {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+/* Skill tiles: bigger, coloured, icon on top */
+
+.lp-skills {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 16px;
+}
+
+.lp-skill {
+  border-radius: 18px;
+  padding: 24px 18px 20px;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-height: 150px;
+  justify-content: space-between;
+}
+
+.lp-skill .ic {
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  background: var(--surface);
+  display: grid;
+  place-items: center;
+}
+
+.lp-skill svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.sk-blue {
+  background: #DCE7FF;
+}
+
+.sk-blue svg {
+  stroke: var(--primary);
+}
+
+.sk-amber {
+  background: #FFE6B0;
+}
+
+.sk-amber svg {
+  stroke: #B45309;
+}
+
+.sk-green {
+  background: #CFF1DD;
+}
+
+.sk-green svg {
+  stroke: #15803D;
+}
+
+.sk-purple {
+  background: #E8DDFF;
+}
+
+.sk-purple svg {
+  stroke: var(--purple);
+}
+
+.sk-pink {
+  background: #FFD9E8;
+}
+
+.sk-pink svg {
+  stroke: #BE185D;
+}
+
+.sk-teal {
+  background: #C9EFEA;
+}
+
+.sk-teal svg {
+  stroke: var(--teal);
+}
+
+/* Three roles: columns split by thin lines, not cards */
+
+.lp-roles {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.lp-role {
+  padding: 8px 40px;
+}
+
+.lp-role + .lp-role {
+  border-left: 1px solid var(--border);
+}
+
+.lp-role:first-child {
+  padding-left: 0;
+}
+
+.lp-role:last-child {
+  padding-right: 0;
+}
+
+.lp-role .ic {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin-bottom: 20px;
+}
+
+.lp-role .ic svg {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lp-role h3 {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  margin-bottom: 14px;
+}
+
+.lp-role li {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+  color: var(--muted);
+}
+
+.lp-role li::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.5;
+  margin-top: 10px;
+  flex-shrink: 0;
+}
+
+.role-blue .ic {
+  background: var(--primary-soft);
+}
+
+.role-blue .ic svg {
+  stroke: var(--primary);
+}
+
+.role-amber .ic {
+  background: var(--warning-soft);
+}
+
+.role-amber .ic svg {
+  stroke: #B45309;
+}
+
+.role-green .ic {
+  background: var(--success-soft);
+}
+
+.role-green .ic svg {
+  stroke: var(--success);
+}
+
+.lp-roles-note {
+  margin-top: 36px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+}
+
+/* How it works: a real sequence, so numbers are used */
+
+.lp-steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+}
+
+.lp-steps::before {
+  content: "";
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  right: 25px;
+  height: 2px;
+  background: #BFD0F5;
+}
+
+.lp-step {
+  position: relative;
+}
+
+.lp-step .n {
+  position: relative;
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 800;
+  font-size: 1.15rem;
+  display: grid;
+  place-items: center;
+  margin-bottom: 18px;
+  box-shadow: 0 0 0 6px var(--sky-soft);
+}
+
+.lp-step:nth-child(2) .n {
+  background: var(--accent-dark);
+}
+
+.lp-step:nth-child(3) .n {
+  background: #16A34A;
+}
+
+.lp-step:nth-child(4) .n {
+  background: var(--purple);
+}
+
+.lp-step h3 {
+  font-size: 1.2rem;
+  margin-bottom: 6px;
+}
+
+.lp-cta {
+  background: linear-gradient(135deg, var(--hero-from), var(--hero-to));
+  padding: 80px 0;
+  color: #fff;
+}
+
+.lp-cta .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.lp-cta h2 {
+  font-family: var(--font-display);
+  color: #fff;
+  font-size: 2.4rem;
+}
+
+.lp-cta p {
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 6px;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 960px) {
+  .lp-hero .container {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-hero h1 {
+    font-size: 2.8rem;
+  }
+
+  .lp-courses {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lp-skills {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .lp-roles {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .lp-role, .lp-role:first-child, .lp-role:last-child {
+    padding: 0;
+  }
+
+  .lp-role + .lp-role {
+    border-left: none;
+    border-top: 1px solid var(--border);
+    padding-top: 32px;
+  }
+
+  .lp-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lp-steps::before {
+    display: none;
+  }
+}
+
+.footer {
+  background: var(--footer-bg);
+  color: var(--footer-text);
+  padding: 26px 0;
+  margin-top: 0;
+}
+
+.footer .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.footer small {
+  font-size: 0.86rem;
+}
+
+@media (max-width: 700px) {
+  .footer .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .lp-hero h1 {
+    font-size: 2.1rem;
+  }
+
+  .lp-courses {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-skills {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lp-steps {
+    grid-template-columns: 1fr;
+  }
+
+  .lp-cta h2 {
+    font-size: 1.8rem;
+  }
+
+  .lp-cta .btn {
+    width: 100%;
+  }
+}
+
+/* Hero: soft dot pattern behind everything */
+
+.lp-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.16) 1px, transparent 1px);
+  background-size: 26px 26px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 85%);
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 85%);
+}
+
+.lp-hero .container {
+  position: relative;
+}
+
+/* Hero: three short facts under the buttons (all true, no made-up numbers) */
+
+.lp-stats {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.lp-stat {
+  background: rgba(255, 255, 255, 0.10);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 14px;
+  padding: 12px 18px;
+  min-width: 140px;
+}
+
+.lp-stat strong {
+  display: block;
+  color: #fff;
+  font-size: 1.05rem;
+}
+
+.lp-stat span {
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 0.85rem;
+}
+
+/* Hero: subject chips float gently and grow a little on hover */
+
+@keyframes lp-float { 0%, 100% { translate: 0 0; } 50% { translate: 0 -7px; } }
+
+.lp-chip {
+  animation: lp-float 5s ease-in-out infinite;
+  transition: scale 0.2s;
+  cursor: default;
+}
+
+.lp-chip:nth-of-type(2) {
+  animation-delay: -1s;
+}
+
+.lp-chip:nth-of-type(3) {
+  animation-delay: -2s;
+}
+
+.lp-chip:nth-of-type(4) {
+  animation-delay: -3s;
+}
+
+.lp-chip:nth-of-type(5) {
+  animation-delay: -4s;
+}
+
+.lp-chip:hover {
+  scale: 1.08;
+}
+
+/* Group headings with a small icon */
+
+.lp-group {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.lp-group svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: var(--primary);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* Course and skill tiles react to the mouse */
+
+.lp-course, .lp-skill {
+  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+}
+
+.lp-skill:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Roles: coloured bar on top of each column */
+
+.lp-role {
+  position: relative;
+  padding-top: 30px;
+}
+
+.lp-role::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 40px;
+  width: 56px;
+  height: 4px;
+  border-radius: 4px;
+  background: var(--primary);
+}
+
+.lp-role:first-child::before {
+  left: 0;
+}
+
+.lp-role.role-amber::before {
+  background: var(--accent);
+}
+
+.lp-role.role-green::before {
+  background: #16A34A;
+}
+
+.lp-role .ic {
+  transition: transform 0.2s;
+}
+
+.lp-role:hover .ic {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+/* How it works: the line now fades through the step colours */
+
+.lp-steps::before {
+  background: linear-gradient(90deg, var(--primary), var(--accent), #16A34A, var(--purple));
+  opacity: 0.45;
+}
+
+.lp-step .n {
+  transition: transform 0.2s;
+}
+
+.lp-step:hover .n {
+  transform: scale(1.1);
+}
+
+/* Why SkillBridge: four feature cards */
+
+.lp-features {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.lp-feature {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 26px 22px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.lp-feature:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.lp-feature .ic {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 16px;
+}
+
+.lp-feature .ic svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lp-feature h3 {
+  font-size: 1.1rem;
+  margin-bottom: 6px;
+}
+
+.lp-feature p {
+  font-size: 0.95rem;
+}
+
+.f-blue .ic {
+  background: var(--primary-soft);
+}
+
+.f-blue svg {
+  stroke: var(--primary);
+}
+
+.f-amber .ic {
+  background: var(--warning-soft);
+}
+
+.f-amber svg {
+  stroke: #B45309;
+}
+
+.f-green .ic {
+  background: var(--success-soft);
+}
+
+.f-green svg {
+  stroke: var(--success);
+}
+
+.f-purple .ic {
+  background: var(--lilac-soft);
+}
+
+.f-purple svg {
+  stroke: var(--purple);
+}
+
+/* Full footer (landing page). App pages keep the small footer. */
+
+.footer-full {
+  padding: 64px 0 0;
+}
+
+.footer-full .container {
+  display: block;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr 1fr 1.2fr;
+  gap: 40px;
+  padding-bottom: 48px;
+}
+
+.footer-brand .logo {
+  color: #fff;
+  margin-bottom: 14px;
+}
+
+.footer-brand .logo .accent {
+  color: #8FB0FF;
+}
+
+.footer-brand p {
+  color: var(--footer-text);
+  font-size: 0.95rem;
+  max-width: 320px;
+}
+
+.footer-tagline {
+  color: #fff;
+  font-weight: 650;
+  margin-bottom: 8px;
+}
+
+.footer-col h4 {
+  color: #fff;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 16px;
+}
+
+.footer-col li {
+  margin-bottom: 10px;
+  font-size: 0.95rem;
+}
+
+.footer-col a {
+  color: var(--footer-text);
+}
+
+.footer-col a:hover {
+  color: #fff;
+  text-decoration: none;
+}
+
+.footer-col .tick-li {
+  display: flex;
+  gap: 8px;
+}
+
+.footer-col .tick-li::before {
+  content: "\2713";
+  color: #6EE7A0;
+  font-weight: 700;
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.12);
+  padding: 22px 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.footer-bottom small {
+  color: var(--footer-text);
+}
+
+.footer-bottom a {
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 960px) {
+  .lp-features {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .lp-role::before, .lp-role:first-child::before {
+    left: 0;
+  }
+}
+
+@media (max-width: 700px) {
+  .lp-features {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+    text-align: left;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  .footer-full .container {
+    text-align: left;
+  }
+
+  .lp-stat {
+    flex: 1;
+    min-width: 120px;
+  }
+}
+
+/* Respect people who turn animations off */
+
+@media (prefers-reduced-motion: reduce) {
+  .lp-chip {
+    animation: none;
+  }
+
+  .lp-course, .lp-skill, .lp-feature, .lp-role .ic, .lp-step .n, .lp-chip {
+    transition: none;
+  }
+}
+
+/* Two more feature card colours */
+
+.f-teal .ic {
+  background: #D5F2EE;
+}
+
+.f-teal svg {
+  stroke: var(--teal);
+}
+
+.f-rose .ic {
+  background: #FFE0EC;
+}
+
+.f-rose svg {
+  stroke: #BE185D;
+}
+
+/* Short line under the four example courses */
+
+.lp-courses {
+  margin-bottom: 14px;
+}
+
+.lp-and-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 40px;
+  padding: 8px 18px 8px 10px;
+  border: 1.5px dashed #BFD0F5;
+  border-radius: 999px;
+  background: var(--primary-soft);
+  color: var(--muted);
+  font-weight: 400;
+  font-size: 0.95rem;
+}
+
+.lp-and-more span {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #fff;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  line-height: 1;
+}
