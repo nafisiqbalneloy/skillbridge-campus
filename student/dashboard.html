@@ -1,0 +1,117 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="dashboard.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="subjects.html" class="">Subjects</a></li>
+          <li><a href="posts.html" class="">Posts</a></li>
+          <li><a href="tutors.html" class="">Tutors</a></li>
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="profile.html" class="nav-profile "><span class="avatar sm">NN</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container row-between">
+    <div>
+      <h1>Hi, Nafis Iqbal Neloy</h1>
+      <p>Your requests and sessions.</p>
+    </div>
+    <a href="tutors.html" class="btn btn-accent">Find a tutor</a>
+  </div>
+</section>
+
+<div class="container page-body">
+
+  
+
+  <div class="card">
+    <h3 class="card-title">My sessions</h3>
+    
+    <div class="list-row">
+      <div class="list-main">
+        <div class="avatar sm alt2">AM</div>
+        <div>
+          <div class="list-title">Data Structures with Abdullah Al Muhaimin</div>
+          <div class="list-sub">Tue, 22 Dec 2026, 4:00 PM &middot; Google Meet</div>
+        </div>
+      </div>
+      <div class="row">
+        
+        <span class="badge badge-accepted">accepted</span>
+        <a href="session.html" class="btn btn-outline btn-sm">Open</a>
+      </div>
+    </div>
+    
+    <div class="list-row">
+      <div class="list-main">
+        <div class="avatar sm alt1">ST</div>
+        <div>
+          <div class="list-title">Graphic Design with Sifat Tasnim</div>
+          <div class="list-sub">Tue, 8 Dec 2026, 4:00 PM &middot; Google Meet</div>
+        </div>
+      </div>
+      <div class="row">
+        
+        <span class="badge badge-completed">completed</span>
+        <a href="session.html" class="btn btn-outline btn-sm">Open</a>
+      </div>
+    </div>
+    
+    <div class="list-row">
+      <div class="list-main">
+        <div class="avatar sm alt2">AM</div>
+        <div>
+          <div class="list-title">Data Structures with Abdullah Al Muhaimin</div>
+          <div class="list-sub">Sat, 5 Dec 2026, 10:00 AM &middot; Google Meet</div>
+        </div>
+      </div>
+      <div class="row">
+        
+        <span class="badge badge-completed">completed</span>
+        <a href="session.html" class="btn btn-outline btn-sm">Open</a>
+      </div>
+    </div>
+    
+  </div>
+</div>
+
+  </main>
+
+  
+</body>
+</html>

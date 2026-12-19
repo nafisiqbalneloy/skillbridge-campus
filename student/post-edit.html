@@ -1,0 +1,195 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Edit post - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="post-edit.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="subjects.html" class="">Subjects</a></li>
+          <li><a href="posts.html" class="active">Posts</a></li>
+          <li><a href="tutors.html" class="">Tutors</a></li>
+          <li><a href="dashboard.html" class="">Dashboard</a></li>
+          <li><a href="profile.html" class="nav-profile "><span class="avatar sm">NN</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container container-sm">
+    <div class="breadcrumb"><a href="posts.html">Posts</a> / Edit</div>
+    <h1>Edit post</h1>
+    <p>Students post a learning request. Approved tutors can also post a teaching offer.</p>
+  </div>
+</section>
+
+<div class="container container-sm page-body">
+  <form class="card" novalidate>
+    
+    <div class="form-row">
+      
+
+<div class="form-group">
+  <label for="id_post_type">Post type</label>
+  <select name="post_type" class="form-control" required id="id_post_type">
+  <option value="">Select post type</option>
+
+  <option value="offer">Teaching offer</option>
+
+  <option value="request" selected>Learning request</option>
+
+</select>
+  
+  
+</div>
+
+      
+
+<div class="form-group">
+  <label for="id_subject">Subject</label>
+  <select name="subject" class="form-control" required id="id_subject">
+  <option value="">Select a subject</option>
+
+  <option value="19">Business Statistics</option>
+
+  <option value="18">Financial Accounting</option>
+
+  <option value="20">Organizational Behavior</option>
+
+  <option value="17">Principles of Marketing</option>
+
+  <option value="9">Algorithms</option>
+
+  <option value="13">Computer Networks</option>
+
+  <option value="1">Data Structures</option>
+
+  <option value="10">Database Systems</option>
+
+  <option value="12">Object Oriented Programming</option>
+
+  <option value="11">Operating Systems</option>
+
+  <option value="21">Engineering Mechanics</option>
+
+  <option value="22">Structural Analysis</option>
+
+  <option value="14">Circuit Analysis</option>
+
+  <option value="15">Digital Logic Design</option>
+
+  <option value="16">Electronic Devices</option>
+
+  <option value="24">Macroeconomics</option>
+
+  <option value="23">Microeconomics</option>
+
+  <option value="26">Academic Writing</option>
+
+  <option value="25">English Composition</option>
+
+  <option value="2">Calculus</option>
+
+  <option value="27">Linear Algebra</option>
+
+  <option value="28">Probability and Statistics</option>
+
+  <option value="29">Excel for Business</option>
+
+  <option value="5">Graphic Design</option>
+
+  <option value="8">Public Speaking</option>
+
+  <option value="3" selected>Python</option>
+
+  <option value="6">UI/UX</option>
+
+  <option value="7">Video Editing</option>
+
+  <option value="4">Web Development</option>
+
+</select>
+  
+  
+</div>
+
+    </div>
+    
+
+<div class="form-group">
+  <label for="id_title">Title</label>
+  <input type="text" name="title" value="Need help with Python loops" maxlength="150" placeholder="For example: Help with linked lists" class="form-control" required id="id_title">
+  
+  
+</div>
+
+    
+
+<div class="form-group">
+  <label for="id_description">Description</label>
+  <textarea name="description" cols="40" rows="10" placeholder="Write a few lines about what you need or can teach." class="form-control" required id="id_description">
+I am stuck on nested loops and lists.</textarea>
+  <div class="form-help">Explain what you need or what you can teach.</div>
+  
+</div>
+
+    
+
+<div class="form-group">
+  <label for="id_preferred_mode">Preferred mode</label>
+  <select name="preferred_mode" class="form-control" id="id_preferred_mode">
+  <option value="any" selected>Any mode</option>
+
+  <option value="in_person">In person</option>
+
+  <option value="meet">Google Meet</option>
+
+  <option value="discord">Discord</option>
+
+</select>
+  
+  
+</div>
+
+    <div class="btn-group">
+      <button type="submit" class="btn btn-accent">Save changes</button>
+      <a href="posts.html" class="btn btn-outline">Cancel</a>
+    </div>
+  </form>
+</div>
+
+  </main>
+
+  
+</body>
+</html>

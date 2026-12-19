@@ -1,0 +1,176 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply to be a tutor - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="tutor-apply.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="subjects.html" class="">Subjects</a></li>
+          <li><a href="posts.html" class="">Posts</a></li>
+          <li><a href="tutors.html" class="">Tutors</a></li>
+          <li><a href="dashboard.html" class="">Dashboard</a></li>
+          <li><a href="profile.html" class="nav-profile active"><span class="avatar sm">NN</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container container-sm">
+    <div class="breadcrumb"><a href="profile.html">My profile</a> / Tutor application</div>
+    <h1>Apply to be a tutor</h1>
+    <p>Tell us what you can teach. An admin reviews every application.</p>
+  </div>
+</section>
+
+<div class="container container-sm page-body">
+  <div class="alert alert-info">Your application stays <strong>pending</strong> until an admin approves or rejects it.</div>
+
+  <form class="card" novalidate>
+    
+    <div class="form-group">
+      <label>Subjects you can teach</label>
+      <div class="check-list">
+        
+        <h4 class="check-group">Bachelor of Business Administration</h4>
+        <label><input type="checkbox" name="subjects" value="19" id="id_subjects_0"> Business Statistics</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="18" id="id_subjects_1"> Financial Accounting</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="20" id="id_subjects_2"> Organizational Behavior</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="17" id="id_subjects_3"> Principles of Marketing</label>
+        
+        <h4 class="check-group">Computer Science and Engineering</h4>
+        <label><input type="checkbox" name="subjects" value="9" id="id_subjects_4"> Algorithms</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="13" id="id_subjects_5"> Computer Networks</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="1" id="id_subjects_6"> Data Structures</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="10" id="id_subjects_7"> Database Systems</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="12" id="id_subjects_8"> Object Oriented Programming</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="11" id="id_subjects_9"> Operating Systems</label>
+        
+        <h4 class="check-group">Civil Engineering</h4>
+        <label><input type="checkbox" name="subjects" value="21" id="id_subjects_10"> Engineering Mechanics</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="22" id="id_subjects_11"> Structural Analysis</label>
+        
+        <h4 class="check-group">Electrical and Electronic Engineering</h4>
+        <label><input type="checkbox" name="subjects" value="14" id="id_subjects_12"> Circuit Analysis</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="15" id="id_subjects_13"> Digital Logic Design</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="16" id="id_subjects_14"> Electronic Devices</label>
+        
+        <h4 class="check-group">Economics</h4>
+        <label><input type="checkbox" name="subjects" value="24" id="id_subjects_15"> Macroeconomics</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="23" id="id_subjects_16"> Microeconomics</label>
+        
+        <h4 class="check-group">English</h4>
+        <label><input type="checkbox" name="subjects" value="26" id="id_subjects_17"> Academic Writing</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="25" id="id_subjects_18"> English Composition</label>
+        
+        <h4 class="check-group">Mathematics</h4>
+        <label><input type="checkbox" name="subjects" value="2" id="id_subjects_19"> Calculus</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="27" id="id_subjects_20"> Linear Algebra</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="28" id="id_subjects_21"> Probability and Statistics</label>
+        
+        <h4 class="check-group">Practical skills</h4>
+        <label><input type="checkbox" name="subjects" value="29" id="id_subjects_22"> Excel for Business</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="5" id="id_subjects_23"> Graphic Design</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="8" id="id_subjects_24"> Public Speaking</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="3" id="id_subjects_25"> Python</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="6" id="id_subjects_26"> UI/UX</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="7" id="id_subjects_27"> Video Editing</label>
+        
+        
+        <label><input type="checkbox" name="subjects" value="4" id="id_subjects_28"> Web Development</label>
+        
+      </div>
+      
+    </div>
+    
+
+<div class="form-group">
+  <label for="id_note">Note</label>
+  <textarea name="note" cols="40" rows="10" placeholder="For example: I scored A in Data Structures and I have tutored juniors." class="form-control" required id="id_note">
+</textarea>
+  <div class="form-help">Share your grades, experience or projects.</div>
+  
+</div>
+
+    <div class="btn-group">
+      <button type="submit" class="btn btn-accent">Send application</button>
+      <a href="profile.html" class="btn btn-outline">Cancel</a>
+    </div>
+  </form>
+</div>
+
+  </main>
+
+  
+</body>
+</html>

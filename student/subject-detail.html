@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Data Structures - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="subject-detail.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="subjects.html" class="active">Subjects</a></li>
+          <li><a href="posts.html" class="">Posts</a></li>
+          <li><a href="tutors.html" class="">Tutors</a></li>
+          <li><a href="dashboard.html" class="">Dashboard</a></li>
+          <li><a href="profile.html" class="nav-profile "><span class="avatar sm">NN</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container">
+    <div class="breadcrumb"><a href="subjects.html">Subjects</a> / Data Structures</div>
+    <div class="row">
+      <h1>Data Structures</h1>
+      <span class="tag ">Academic course</span>
+    </div>
+    <p>Arrays, linked lists, stacks, queues, trees and graphs.</p>
+  </div>
+</section>
+
+<div class="container page-body">
+  <h2 class="mb-2">Tutors for Data Structures</h2>
+  <p class="mb-2">Approved tutors, highest rated first.</p>
+  
+  <div class="grid grid-3">
+    
+
+<div class="card card-hover tutor-card">
+  <a href="tutor-detail.html" class="tutor-head" style="text-decoration:none;">
+    <div class="avatar alt2">AM</div>
+    <div>
+      <div class="tutor-name">Abdullah Al Muhaimin</div>
+      <div class="tutor-dept">Computer Science and Engineering</div>
+    </div>
+  </a>
+  
+  <div class="stars">★ <span class="num"><strong>4.5</strong> (2 reviews)</span></div>
+  
+  <div class="tag-list">
+    <span class="tag ">Algorithms</span><span class="tag ">Data Structures</span><span class="tag tag-skill">Python</span>
+  </div>
+  
+  <a href="request-session.html" class="btn btn-accent btn-block">Request session</a>
+  
+</div>
+
+  </div>
+  
+</div>
+
+  </main>
+
+  
+</body>
+</html>

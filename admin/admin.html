@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin overview - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="admin.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="admin.html" class="">Admin</a></li>
+          <li><a href="../student/subjects.html" class="">Subjects</a></li>
+          <li><a href="../student/posts.html" class="">Posts</a></li>
+          <li><a href="../student/tutors.html" class="">Tutors</a></li>
+          
+          <li><a href="../student/profile.html" class="nav-profile "><span class="avatar sm">SA</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container">
+    <h1>Admin overview</h1>
+    <p>A quick look at what needs your attention.</p>
+  </div>
+</section>
+
+<div class="container page-body">
+  <div class="admin-layout">
+    <aside class="card side-nav">
+      <div class="head">Admin</div>
+      <a href="admin.html" class="active">Overview</a>
+      <a href="admin-applications.html" class="">Tutor applications</a>
+      <a href="admin-subjects.html" class="">Subjects</a>
+      <a href="admin-users.html" class="">Users</a>
+      <a href="admin-reports.html" class="">Reports</a>
+    </aside>
+    <div>
+      
+<div class="grid grid-4 mb-3">
+  <div class="card stat"><span class="value">5</span><span class="label">Users</span></div>
+  <div class="card stat"><span class="value">2</span><span class="label">Approved tutors</span></div>
+  <div class="card stat accent"><span class="value">2</span><span class="label">Pending applications</span></div>
+  <div class="card stat accent"><span class="value">2</span><span class="label">Open reports</span></div>
+</div>
+
+<div class="card mb-3">
+  <div class="row-between card-title"><h3>Pending tutor applications</h3><a href="admin-applications.html" class="small">See all</a></div>
+  
+  <div class="list-row">
+    <div class="list-main">
+      <div class="avatar sm alt4">F</div>
+      <div><div class="list-title">Farjana Akter Prema</div><div class="list-sub">CSE &middot; Python, Data Structures</div></div>
+    </div>
+    <a href="admin-applications.html" class="btn btn-primary btn-sm">Review</a>
+  </div>
+  
+  <div class="list-row">
+    <div class="list-main">
+      <div class="avatar sm">N</div>
+      <div><div class="list-title">Nafis Iqbal Neloy</div><div class="list-sub">BBA &middot; Public Speaking</div></div>
+    </div>
+    <a href="admin-applications.html" class="btn btn-primary btn-sm">Review</a>
+  </div>
+  
+</div>
+
+<div class="card">
+  <div class="row-between card-title"><h3>Open reports</h3><a href="admin-reports.html" class="small">See all</a></div>
+  
+  <div class="list-row">
+    <div>
+      <div class="list-title">Message: You are useless, just give me the answers.</div>
+      <div class="list-sub">Abusive language &middot; reported by Abdullah Al Muhaimin</div>
+    </div>
+    <a href="admin-reports.html" class="btn btn-outline btn-sm">Open</a>
+  </div>
+  
+  <div class="list-row">
+    <div>
+      <div class="list-title">Post: Buy cheap assignments here</div>
+      <div class="list-sub">Spam &middot; reported by Nafis Iqbal Neloy</div>
+    </div>
+    <a href="admin-reports.html" class="btn btn-outline btn-sm">Open</a>
+  </div>
+  
+</div>
+
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  
+</body>
+</html>

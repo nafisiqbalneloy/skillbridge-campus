@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign up - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="register.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar navbar-guest">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+<nav>
+  <ul class="nav-links">
+    <li><a href="login.html" class="btn btn-outline btn-sm">Log in</a></li>
+    <li><a href="register.html" class="btn btn-primary btn-sm">Sign up</a></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<div class="auth-wrap">
+  <div class="card auth-card" style="max-width: 520px;">
+    <h2>Create your account</h2>
+    <p class="sub">Everyone starts as a student. You can apply to become a tutor later.</p>
+
+    <form novalidate>
+      
+      
+
+<div class="form-group">
+  <label for="id_full_name">Full name</label>
+  <input type="text" name="full_name" placeholder="Your full name" autocomplete="name" maxlength="100" class="form-control" required id="id_full_name">
+  
+  
+</div>
+
+      
+
+<div class="form-group">
+  <label for="id_username">Username</label>
+  <input type="text" name="username" placeholder="Choose a username" autocomplete="username" maxlength="150" class="form-control" required id="id_username">
+  
+  
+</div>
+
+      
+
+<div class="form-group">
+  <label for="id_department">Department</label>
+  <select name="department" class="form-control" id="id_department">
+  <option value="" selected>Select your department</option>
+
+  <option value="CSE">CSE - Computer Science and Engineering</option>
+
+  <option value="EEE">EEE - Electrical and Electronic Engineering</option>
+
+  <option value="BBA">BBA - Bachelor of Business Administration</option>
+
+  <option value="Civil Engineering">Civil Engineering</option>
+
+  <option value="Economics">Economics</option>
+
+  <option value="English">English</option>
+
+  <option value="Mathematics">Mathematics</option>
+
+  <option value="Other">Other</option>
+
+</select>
+  
+  
+</div>
+
+      
+
+<div class="form-group">
+  <label for="id_email">UIU email</label>
+  <input type="email" name="email" placeholder="yourname@bscse.uiu.ac.bd" autocomplete="email" maxlength="320" class="form-control" required id="id_email">
+  <div class="form-help">Use your UIU email, for example name@bscse.uiu.ac.bd.</div>
+  
+</div>
+
+      <div class="form-row">
+        
+
+<div class="form-group">
+  <label for="id_password1">Password</label>
+  <input type="password" name="password1" placeholder="At least 8 characters" autocomplete="new-password" class="form-control" required id="id_password1">
+  
+  
+</div>
+
+        
+
+<div class="form-group">
+  <label for="id_password2">Confirm password</label>
+  <input type="password" name="password2" placeholder="Type the password again" autocomplete="new-password" class="form-control" required id="id_password2">
+  
+  
+</div>
+
+      </div>
+      <p class="form-help" style="margin: -6px 0 18px;">Use 8 or more characters and avoid common passwords.</p>
+      <button type="submit" class="btn btn-accent btn-block btn-lg">Create account</button>
+    </form>
+
+    <p class="auth-foot">Already have an account? <a href="login.html">Log in</a></p>
+  </div>
+</div>
+
+  </main>
+
+  
+</body>
+</html>

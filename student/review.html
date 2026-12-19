@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leave a review - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="review.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="subjects.html" class="">Subjects</a></li>
+          <li><a href="posts.html" class="">Posts</a></li>
+          <li><a href="tutors.html" class="">Tutors</a></li>
+          <li><a href="dashboard.html" class="active">Dashboard</a></li>
+          <li><a href="profile.html" class="nav-profile "><span class="avatar sm alt1">ST</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container container-sm">
+    <div class="breadcrumb"><a href="session.html">Session</a> / Review</div>
+    <h1>Rate your session</h1>
+    <p>Algorithms with Abdullah Al Muhaimin</p>
+  </div>
+</section>
+
+<div class="container container-sm page-body">
+  <form class="card" novalidate>
+    
+    
+    <div class="form-group">
+      <label>Rating</label>
+      <div class="star-pick">
+        <label><input type="radio" name="rating" value="1"> 1 ★</label><label><input type="radio" name="rating" value="2"> 2 ★</label><label><input type="radio" name="rating" value="3"> 3 ★</label><label><input type="radio" name="rating" value="4"> 4 ★</label><label><input type="radio" name="rating" value="5"> 5 ★</label>
+      </div>
+    </div>
+    <div class="form-group">
+      <label for="comment">Comment (optional)</label>
+      <textarea id="comment" name="comment" class="form-control" placeholder="What did you like? What can be better?"></textarea>
+      <div class="form-help">You can review a session only once.</div>
+    </div>
+    <div class="btn-group">
+      <button type="submit" class="btn btn-accent">Submit review</button>
+      <a href="session.html" class="btn btn-outline">Cancel</a>
+    </div>
+  </form>
+</div>
+
+  </main>
+
+  
+</body>
+</html>

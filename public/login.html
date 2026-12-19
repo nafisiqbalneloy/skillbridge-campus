@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Log in - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="login.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar navbar-guest">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+<nav>
+  <ul class="nav-links">
+    <li><a href="login.html" class="btn btn-outline btn-sm">Log in</a></li>
+    <li><a href="register.html" class="btn btn-primary btn-sm">Sign up</a></li>
+  </ul>
+</nav>
+
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<div class="auth-wrap">
+  <div class="card auth-card">
+    <h2>Welcome back</h2>
+    <p class="sub">Log in to book sessions and chat with your tutors.</p>
+
+    <form novalidate>
+      
+      
+      <div class="form-group">
+        <label for="id_username">UIU email</label>
+        <input type="text" name="username" id="id_username" class="form-control" placeholder="yourname@bscse.uiu.ac.bd" value="" autocomplete="username" required>
+        <div class="form-help">Use the email you signed up with. Your username also works.</div>
+        
+      </div>
+      <div class="form-group">
+        <label for="id_password">Password</label>
+        <input type="password" name="password" id="id_password" class="form-control" placeholder="Your password" autocomplete="current-password" required>
+        
+      </div>
+      <button type="submit" class="btn btn-primary btn-block btn-lg">Log in</button>
+    </form>
+
+    <p class="auth-foot">New here? <a href="register.html">Create an account</a></p>
+  </div>
+</div>
+
+  </main>
+
+  
+</body>
+</html>

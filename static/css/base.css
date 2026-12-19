@@ -1,0 +1,125 @@
+/* ==========================================================
+   SkillBridge Campus - base.css  (theme: Campus Fresh)
+   Only the colour variables and the basic reset are here.
+   All other styles are in each page's own CSS file, next to the
+   HTML file with the same name (student/dashboard.html uses
+   student/dashboard.css).
+   ========================================================== */
+
+/* ---------- Variables ---------- */
+
+:root {
+  --bg: #FBF5EA;
+  --surface: #FFFCF7;
+  --border: #EBDFCB;
+  --text: #14213D;
+  --muted: #5B6478;
+  --primary: #1D4ED8;
+  --primary-dark: #1E40AF;
+  --primary-soft: #E8EEFD;
+  --accent: #F59E0B;
+  --accent-dark: #D97706;
+  --success: #15803D;
+  --success-soft: #DCFCE7;
+  --danger: #B91C1C;
+  --danger-soft: #FEE2E2;
+  --warning-soft: #FEF3C7;
+  --warning-text: #92400E;
+  --chat-other: #F3EADA;
+  --footer-bg: #0B1B4D;
+  --footer-text: #B7C0D4;
+  --hero-from: #0B1B4D;
+  --hero-to: #1D4ED8;
+  --sky-soft: #FFECD6;
+  --header-bg: #FFF4E3;
+  --peach-soft: #FFF3DC;
+  --mint-soft: #E4F7EC;
+  --lilac-soft: #F0E9FF;
+  --purple: #7C3AED;
+  --teal: #0F766E;
+  --radius: 12px;
+  --radius-sm: 8px;
+  --shadow: 0 1px 2px rgba(20, 33, 61, 0.05), 0 4px 14px rgba(20, 33, 61, 0.05);
+  --shadow-hover: 0 4px 8px rgba(20, 33, 61, 0.06), 0 14px 30px rgba(20, 33, 61, 0.10);
+  --font-display: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --font: "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+}
+
+/* ---------- Reset and basics ---------- */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  font-size: 17px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  flex: 1;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.25;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+
+h2 {
+  font-size: 1.65rem;
+  font-weight: 700;
+}
+
+h3 {
+  font-size: 1.1rem;
+  font-weight: 650;
+}
+
+p {
+  color: var(--muted);
+}
+
+strong {
+  color: var(--text);
+}
+
+/* ---------- Phone width ---------- */
+
+@media (max-width: 700px) {
+  body {
+    font-size: 16px;
+  }
+}

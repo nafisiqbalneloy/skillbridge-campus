@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My profile - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="profile.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="subjects.html" class="">Subjects</a></li>
+          <li><a href="posts.html" class="">Posts</a></li>
+          <li><a href="tutors.html" class="">Tutors</a></li>
+          <li><a href="dashboard.html" class="">Dashboard</a></li>
+          <li><a href="profile.html" class="nav-profile active"><span class="avatar sm">NN</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container">
+    <div class="profile-head">
+      <div class="avatar lg">NN</div>
+      <div class="info">
+        <h1>Nafis Iqbal Neloy</h1>
+        <p>Bachelor of Business Administration
+          <span class="badge badge-neutral" style="margin-left:6px;">Student</span>
+        </p>
+      </div>
+      <a href="profile-edit.html" class="btn btn-outline">Edit profile</a>
+    </div>
+  </div>
+</section>
+
+<div class="container page-body">
+  <div class="two-col">
+    <div class="card">
+      <h3 class="card-title">About me</h3>
+      <p>Demo account for SkillBridge Campus.</p>
+
+      
+      <h3 class="card-title mt-3">Want to teach?</h3>
+      
+        
+        <p>If you are good at a course or a skill, you can apply to become a tutor. An admin will review your application.</p>
+        <a href="tutor-apply.html" class="btn btn-accent mt-2">Apply to be a tutor</a>
+      
+      
+    </div>
+
+    <div class="card">
+      <h3 class="card-title">Account details</h3>
+      <div class="info-list">
+        <div class="info-item"><div class="k">Username</div><div class="v">student_mim</div></div>
+        <div class="info-item"><div class="k">Email</div><div class="v">student_nafis@example.com</div></div>
+        <div class="info-item">
+          <div class="k">WhatsApp number</div>
+          <div class="v">8801711000005</div>
+          <div class="form-help">Only the other person in a session you share can see this.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  </main>
+
+  
+</body>
+</html>

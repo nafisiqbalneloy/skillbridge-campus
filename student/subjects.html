@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Subjects - SkillBridge Campus</title>
+  <link rel="stylesheet" href="../static/css/base.css">
+  <link rel="stylesheet" href="subjects.css">
+  
+</head>
+<body id="top">
+
+  <!-- Navbar: same on every page. "active" comes from the view to highlight the current link. -->
+  <header class="navbar">
+    <div class="container">
+      <a href="../index.html" class="logo">
+        <span class="logo-mark">
+          <svg viewBox="0 0 24 24"><path d="M3 18c3-9 15-9 18 0"/><path d="M3 18h18"/><path d="M8 18v-4M12 18v-5M16 18v-4"/></svg>
+        </span>
+        <span>SkillBridge <span class="accent">Campus</span></span>
+      </a>
+      
+      <!-- Logged in navbar. Public pages (landing, login, sign up) replace this block. -->
+      <nav>
+        <ul class="nav-links">
+          
+          <li><a href="subjects.html" class="active">Subjects</a></li>
+          <li><a href="posts.html" class="">Posts</a></li>
+          <li><a href="tutors.html" class="">Tutors</a></li>
+          <li><a href="dashboard.html" class="">Dashboard</a></li>
+          <li><a href="profile.html" class="nav-profile "><span class="avatar sm">NN</span> Profile</a></li>
+          <li>
+            <form method="get" action="../index.html"><button type="submit" class="btn btn-outline btn-sm">Log out</button></form>
+          </li>
+        </ul>
+      </nav>
+      
+    </div>
+  </header>
+
+  <!-- Short messages after an action (saved, sent, error) -->
+  
+
+  <!-- Each page puts its own content here -->
+  <main>
+    
+<section class="page-header">
+  <div class="container">
+    <h1>Subjects</h1>
+    <p>Pick a course or a skill to see the tutors who teach it.</p>
+  </div>
+</section>
+
+<div class="container page-body">
+  <form class="card mb-3">
+    <div class="filter-bar">
+      <div class="form-group grow">
+        <label for="q">Search</label>
+        <input type="text" id="q" name="q" value="" class="form-control" placeholder="Search a course or skill">
+      </div>
+      <div class="form-group">
+        <label for="department">Department</label>
+        <select id="department" name="department" class="form-control">
+          <option value="">All departments</option>
+          <option value="BBA" >Bachelor of Business Administration</option><option value="CSE" >Computer Science and Engineering</option><option value="Civil Engineering" >Civil Engineering</option><option value="EEE" >Electrical and Electronic Engineering</option><option value="Economics" >Economics</option><option value="English" >English</option><option value="General" >Practical skills</option><option value="Mathematics" >Mathematics</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="kind">Type</label>
+        <select id="kind" name="kind" class="form-control">
+          <option value="">Courses and skills</option>
+          <option value="course" >Academic courses</option>
+          <option value="skill" >Practical skills</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary">Search</button>
+    </div>
+  </form>
+
+  
+  <div class="row-between mb-2">
+    <h3>Bachelor of Business Administration</h3>
+    <span class="small muted">4 subjects</span>
+  </div>
+  <div class="grid grid-3 mb-3">
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">B</div>
+      <h3>Business Statistics</h3>
+      <p class="small">Data, averages, probability and simple tests.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">F</div>
+      <h3>Financial Accounting</h3>
+      <p class="small">Journals, ledgers and financial statements.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">O</div>
+      <h3>Organizational Behavior</h3>
+      <p class="small">People, teams and leadership in organizations.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">P</div>
+      <h3>Principles of Marketing</h3>
+      <p class="small">Market research, branding and the marketing mix.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+  </div>
+  
+  <div class="row-between mb-2">
+    <h3>Computer Science and Engineering</h3>
+    <span class="small muted">6 subjects</span>
+  </div>
+  <div class="grid grid-3 mb-3">
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">A</div>
+      <h3>Algorithms</h3>
+      <p class="small">Sorting, searching, greedy methods and dynamic programming.</p>
+      <div class="meta">1 tutor</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">C</div>
+      <h3>Computer Networks</h3>
+      <p class="small">Protocols, IP addressing and how the internet works.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">D</div>
+      <h3>Data Structures</h3>
+      <p class="small">Arrays, linked lists, stacks, queues, trees and graphs.</p>
+      <div class="meta">1 tutor</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">D</div>
+      <h3>Database Systems</h3>
+      <p class="small">Tables, SQL queries, keys and normalization.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">O</div>
+      <h3>Object Oriented Programming</h3>
+      <p class="small">Classes, inheritance and design with objects.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">O</div>
+      <h3>Operating Systems</h3>
+      <p class="small">Processes, threads, memory and file systems.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+  </div>
+  
+  <div class="row-between mb-2">
+    <h3>Civil Engineering</h3>
+    <span class="small muted">2 subjects</span>
+  </div>
+  <div class="grid grid-3 mb-3">
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">E</div>
+      <h3>Engineering Mechanics</h3>
+      <p class="small">Forces, equilibrium and friction.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">S</div>
+      <h3>Structural Analysis</h3>
+      <p class="small">Beams, trusses and load calculations.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+  </div>
+  
+  <div class="row-between mb-2">
+    <h3>Electrical and Electronic Engineering</h3>
+    <span class="small muted">3 subjects</span>
+  </div>
+  <div class="grid grid-3 mb-3">
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">C</div>
+      <h3>Circuit Analysis</h3>
+      <p class="small">Ohm law, network theorems and AC circuits.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">D</div>
+      <h3>Digital Logic Design</h3>
+      <p class="small">Logic gates, flip-flops and simple digital circuits.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">E</div>
+      <h3>Electronic Devices</h3>
+      <p class="small">Diodes, transistors and basic amplifiers.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+  </div>
+  
+  <div class="row-between mb-2">
+    <h3>Economics</h3>
+    <span class="small muted">2 subjects</span>
+  </div>
+  <div class="grid grid-3 mb-3">
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">M</div>
+      <h3>Macroeconomics</h3>
+      <p class="small">Growth, inflation and national income.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">M</div>
+      <h3>Microeconomics</h3>
+      <p class="small">Demand, supply and how markets behave.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+  </div>
+  
+  <div class="row-between mb-2">
+    <h3>English</h3>
+    <span class="small muted">2 subjects</span>
+  </div>
+  <div class="grid grid-3 mb-3">
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">A</div>
+      <h3>Academic Writing</h3>
+      <p class="small">Reports, references and research writing.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">E</div>
+      <h3>English Composition</h3>
+      <p class="small">Clear paragraphs, essays and grammar.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+  </div>
+  
+  <div class="row-between mb-2">
+    <h3>Mathematics</h3>
+    <span class="small muted">3 subjects</span>
+  </div>
+  <div class="grid grid-3 mb-3">
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">C</div>
+      <h3>Calculus</h3>
+      <p class="small">Limits, derivatives and integrals step by step.</p>
+      <div class="meta">1 tutor</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">L</div>
+      <h3>Linear Algebra</h3>
+      <p class="small">Vectors, matrices and linear systems.</p>
+      <div class="meta">1 tutor</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon ">P</div>
+      <h3>Probability and Statistics</h3>
+      <p class="small">Chance, distributions and data analysis.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+  </div>
+  
+  <div class="row-between mb-2">
+    <h3>Practical skills</h3>
+    <span class="small muted">7 subjects</span>
+  </div>
+  <div class="grid grid-3 mb-3">
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon skill">E</div>
+      <h3>Excel for Business</h3>
+      <p class="small">Formulas, tables and charts for real work.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon skill">G</div>
+      <h3>Graphic Design</h3>
+      <p class="small">Posters, logos and social media designs.</p>
+      <div class="meta">1 tutor</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon skill">P</div>
+      <h3>Public Speaking</h3>
+      <p class="small">Present with confidence in class and interviews.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon skill">P</div>
+      <h3>Python</h3>
+      <p class="small">Learn Python from the basics to small real projects.</p>
+      <div class="meta">2 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon skill">U</div>
+      <h3>UI/UX</h3>
+      <p class="small">Wireframes, prototypes and friendly interfaces.</p>
+      <div class="meta">1 tutor</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon skill">V</div>
+      <h3>Video Editing</h3>
+      <p class="small">Cut, colour and publish videos.</p>
+      <div class="meta">0 tutors</div>
+    </a>
+    
+    <a href="subject-detail.html" class="card card-hover subject-card" style="text-decoration:none;">
+      <div class="subject-icon skill">W</div>
+      <h3>Web Development</h3>
+      <p class="small">HTML, CSS, JavaScript and Django for beginners.</p>
+      <div class="meta">1 tutor</div>
+    </a>
+    
+  </div>
+  
+</div>
+
+  </main>
+
+  
+</body>
+</html>
