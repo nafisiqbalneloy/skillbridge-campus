@@ -36,10 +36,6 @@
   color: var(--text);
 }
 
-.logo:hover {
-  text-decoration: none;
-}
-
 .logo-mark {
   width: 36px;
   height: 36px;
@@ -77,21 +73,12 @@
   font-size: 0.97rem;
 }
 
-.nav-links a:hover {
-  background: var(--primary-soft);
-  text-decoration: none;
-}
-
 .nav-links .btn {
   margin-left: 6px;
 }
 
 .nav-links a.btn-primary {
   color: #fff;
-}
-
-.nav-links a.btn-primary:hover {
-  background: var(--primary-dark);
 }
 
 .nav-links a.btn-outline {
@@ -102,10 +89,6 @@
 
 .navbar .btn-outline {
   border: 1.5px solid var(--primary);
-}
-
-.navbar .btn-outline:hover {
-  background: var(--primary-soft);
 }
 
 /* ---------- Buttons ---------- */
@@ -121,12 +104,6 @@
   text-align: center;
   font-family: inherit;
   line-height: 1.4;
-  transition: background 0.15s, box-shadow 0.15s, transform 0.1s;
-}
-
-.btn:hover {
-  text-decoration: none;
-  transform: translateY(-1px);
 }
 
 .btn-accent {
@@ -134,29 +111,15 @@
   color: #1F1300;
 }
 
-.btn-accent:hover {
-  background: var(--accent-dark);
-  color: #fff;
-}
-
 .btn-primary {
   background: var(--primary);
   color: #fff;
-}
-
-.btn-primary:hover {
-  background: var(--primary-dark);
 }
 
 .btn-outline {
   background: var(--surface);
   color: var(--primary);
   border-color: var(--border);
-}
-
-.btn-outline:hover {
-  background: var(--primary-soft);
-  border-color: var(--primary);
 }
 
 .btn-lg {
@@ -301,11 +264,6 @@
   background: transparent;
   color: #fff;
   border-color: rgba(255, 255, 255, 0.5);
-}
-
-.btn-ghost:hover {
-  background: rgba(255, 255, 255, 0.12);
-  border-color: #fff;
 }
 
 /* The bridge: students on the left bank, tutors on the right, subjects on the arch */
@@ -903,7 +861,6 @@
 
 .lp-chip {
   animation: lp-float 5s ease-in-out infinite;
-  transition: scale 0.2s;
   cursor: default;
 }
 
@@ -923,10 +880,6 @@
   animation-delay: -4s;
 }
 
-.lp-chip:hover {
-  scale: 1.08;
-}
-
 /* Group headings with a small icon */
 
 .lp-group {
@@ -943,17 +896,6 @@
   stroke-width: 2;
   stroke-linecap: round;
   stroke-linejoin: round;
-}
-
-/* Course and skill tiles react to the mouse */
-
-.lp-course, .lp-skill {
-  transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
-}
-
-.lp-skill:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-hover);
 }
 
 /* Roles: coloured bar on top of each column */
@@ -986,27 +928,11 @@
   background: #16A34A;
 }
 
-.lp-role .ic {
-  transition: transform 0.2s;
-}
-
-.lp-role:hover .ic {
-  transform: scale(1.08) rotate(-4deg);
-}
-
 /* How it works: the line now fades through the step colours */
 
 .lp-steps::before {
   background: linear-gradient(90deg, var(--primary), var(--accent), #16A34A, var(--purple));
   opacity: 0.45;
-}
-
-.lp-step .n {
-  transition: transform 0.2s;
-}
-
-.lp-step:hover .n {
-  transform: scale(1.1);
 }
 
 /* Why SkillBridge: four feature cards */
@@ -1022,12 +948,6 @@
   border: 1px solid var(--border);
   border-radius: 16px;
   padding: 26px 22px;
-  transition: transform 0.2s, box-shadow 0.2s;
-}
-
-.lp-feature:hover {
-  transform: translateY(-4px);
-  box-shadow: var(--shadow-hover);
 }
 
 .lp-feature .ic {
@@ -1144,11 +1064,6 @@
   color: var(--footer-text);
 }
 
-.footer-col a:hover {
-  color: #fff;
-  text-decoration: none;
-}
-
 .footer-col .tick-li {
   display: flex;
   gap: 8px;
@@ -1225,10 +1140,6 @@
 @media (prefers-reduced-motion: reduce) {
   .lp-chip {
     animation: none;
-  }
-
-  .lp-course, .lp-skill, .lp-feature, .lp-role .ic, .lp-step .n, .lp-chip {
-    transition: none;
   }
 }
 

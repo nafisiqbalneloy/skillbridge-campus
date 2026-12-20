@@ -36,10 +36,6 @@
   color: var(--text);
 }
 
-.logo:hover {
-  text-decoration: none;
-}
-
 .logo-mark {
   width: 36px;
   height: 36px;
@@ -77,21 +73,12 @@
   font-size: 0.97rem;
 }
 
-.nav-links a:hover {
-  background: var(--primary-soft);
-  text-decoration: none;
-}
-
 .nav-links .btn {
   margin-left: 6px;
 }
 
 .nav-links a.btn-primary {
   color: #fff;
-}
-
-.nav-links a.btn-primary:hover {
-  background: var(--primary-dark);
 }
 
 .nav-links a.btn-outline {
@@ -102,10 +89,6 @@
 
 .navbar .btn-outline {
   border: 1.5px solid var(--primary);
-}
-
-.navbar .btn-outline:hover {
-  background: var(--primary-soft);
 }
 
 /* ---------- Buttons ---------- */
@@ -121,12 +104,6 @@
   text-align: center;
   font-family: inherit;
   line-height: 1.4;
-  transition: background 0.15s, box-shadow 0.15s, transform 0.1s;
-}
-
-.btn:hover {
-  text-decoration: none;
-  transform: translateY(-1px);
 }
 
 .btn-primary {
@@ -134,19 +111,10 @@
   color: #fff;
 }
 
-.btn-primary:hover {
-  background: var(--primary-dark);
-}
-
 .btn-outline {
   background: var(--surface);
   color: var(--primary);
   border-color: var(--border);
-}
-
-.btn-outline:hover {
-  background: var(--primary-soft);
-  border-color: var(--primary);
 }
 
 .btn-lg {
