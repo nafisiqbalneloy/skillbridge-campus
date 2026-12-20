@@ -346,6 +346,10 @@ textarea.form-control {
   align-items: start;
 }
 
+.admin-layout > * {
+  min-width: 0;
+}
+
 .side-nav {
   padding: 12px;
 }
@@ -380,10 +384,13 @@ textarea.form-control {
 
 /* ---------- Small extras ---------- */
 
-.nav-links a.nav-profile {
+.nav-links .nav-profile {
   display: flex;
   align-items: center;
   gap: 8px;
+  padding: 8px 14px;
+  font-weight: 500;
+  color: var(--text);
 }
 
 .nav-links form {
